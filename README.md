@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/hwannn123">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94!+%EA%B9%80%ED%99%98%ED%9D%AC%EC%9E%85%EB%8B%88%EB%8B%A4+%F0%9F%91%8B;Spring+Boot+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EA%B0%9C%EB%B0%9C%EB%B6%80%ED%84%B0+%EB%B0%B0%ED%8F%AC%EA%B9%8C%EC%A7%80+%F0%9F%9A%A2;%EC%8B%A4%EC%8B%9C%EA%B0%84+%EC%B1%84%ED%8C%85+%C2%B7+%EC%9D%B8%EC%A6%9D+%C2%B7+%EC%BA%90%EC%8B%9C%EC%97%90+%EA%B4%80%EC%8B%AC%EC%9D%B4+%EB%A7%8E%EC%95%84%EC%9A%94" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&repeat=false&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94+%EA%B9%80%ED%99%98%ED%9D%AC%EC%9E%85%EB%8B%88%EB%8B%A4" />
   </a>
 </p>
 
