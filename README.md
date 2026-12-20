@@ -106,6 +106,18 @@
       <img src="https://img.shields.io/badge/QueryDSL-0769AD?style=flat-square" />
     </td>
     <td width="50%" valign="top">
+      <h3>🖥️ <a href="https://github.com/fitlm/fitlm">FitLLM</a></h3>
+      <p>PC 사양에 맞는 로컬 LLM 추천 · 테스트 · 관리 데스크탑 앱 — <b>Main/Preload 백엔드 담당</b></p>
+      <ul>
+        <li>모델 추천 · 성능 테스트 · 리더보드 · 챗봇 · 대시보드 기능 구현</li>
+        <li>Ollama 연동: 모델 로딩 시간과 생성 중 무응답을 분리한 타임아웃(첫 응답 3분 · 토큰 간 30초), 모델별 예열</li>
+        <li>실제 모델 응답 형식을 그대로 넣은 재현 테스트(Vitest)</li>
+        <li>Windows 설치 파일 빌드 · <a href="https://github.com/fitlm/fitlm/releases/tag/v0.3.0">v0.3.0 릴리스</a></li>
+      </ul>
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
     </td>
   </tr>
 </table>
