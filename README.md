@@ -5,6 +5,7 @@
 ## 👨‍💻 Experience
 
 - 🦁 **멋쟁이사자처럼** — 백엔드 (2026.03 ~ 수료 예정)
+- 🎓 **캡스톤디자인 (졸업작품)** — 감정 일기 분석 서비스 emolens 백엔드 (2026.02 ~ 2026.05)
 - 🚏 **2026 간지톤** — 6팀 백엔드 · 2D 실시간 대기실 (2026.11)
 
 ## 📌 Projects
@@ -13,6 +14,7 @@
 | --- | --- | --- |
 | [모아잡](https://github.com/moajob/moajob_BE) | AI 맞춤 채용공고 추천 · 마감 알림 서비스 | 백엔드 단독 · Spring Boot, PostgreSQL, Docker, AWS EC2 |
 | [잠시 정차합니다](https://github.com/2026Ganzi-Thon/2026_GANZITHON_TEAM_06_BE) | 2026 간지톤 · 2D 실시간 대기실 | 백엔드 · STOMP/WebSocket, 300명 동시 접속 부하 테스트 |
+| [emolens](https://github.com/Here-we-go-emolens/emolens_back) | 일기에서 감정을 분석해 기분 · 마음 관리를 돕는 서비스 (캡스톤) | 백엔드 · Spring Boot, Security · OAuth2, JPA · QueryDSL, Redis |
 | [Here_we_go](https://github.com/hwannn123/Here_we_go) | 커뮤니티 게시판 + 실시간 채팅 · 알림 | 백엔드 단독 · Spring Boot, Redis, QueryDSL |
 
 <details>
