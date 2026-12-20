@@ -64,12 +64,13 @@
   <tr>
     <td width="50%" valign="top">
       <h3>💼 <a href="https://github.com/moajob/moajob_BE">모아잡 (moajob)</a></h3>
-      <p>AI 맞춤 채용공고 추천 · 마감 알림 서비스 — <b>백엔드 담당</b></p>
+      <p>AI 맞춤 채용공고 추천 · 마감 알림 서비스 — <b>백엔드 단독 담당</b></p>
       <ul>
-        <li>Spring Boot 3.5 · Java 21, 헥사고날(포트/어댑터) 구조</li>
+        <li>Spring Boot 3.5 · Java 21, 헥사고날(포트/어댑터) 구조, ArchUnit으로 구조 규칙 검사</li>
         <li>JWT 인증(OAuth2 Resource Server), Flyway 마이그레이션</li>
         <li>FastAPI AI 서버 연동, AWS SES 마감 알림 메일 스케줄러</li>
         <li>EC2 한 대에 Docker Compose(Nginx · BE · AI · PostgreSQL)로 배포</li>
+        <li>🔧 운영에서만 나던 AI 요청 본문 유실(HTTP/2 h2c 업그레이드)을 실제 소켓 테스트로 재현 → HTTP/1.1 고정으로 해결</li>
       </ul>
       <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
@@ -93,7 +94,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🗺️ <a href="https://github.com/hwannn123/Here_we_go">Here_we_go</a></h3>
-      <p>커뮤니티 게시판 + 실시간 채팅 + 알림 서비스 <b>(진행 중)</b></p>
+      <p>커뮤니티 게시판 + 실시간 채팅 + 알림 서비스 — <b>백엔드 단독 담당</b></p>
       <ul>
         <li>JWT Access/Refresh 토큰 + Redis 기반 인증</li>
         <li>게시글 · 댓글 · 태그 · 채팅방 · 알림 도메인 설계</li>
@@ -105,70 +106,28 @@
       <img src="https://img.shields.io/badge/QueryDSL-0769AD?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 AI 커뮤니티 서비스</h3>
-      <p>Spring AI(OpenAI)를 붙인 커뮤니티 웹 서비스</p>
-      <ul>
-        <li>Spring Security 로그인, 메일 인증</li>
-        <li>WebSocket 실시간 기능, 고객센터</li>
-        <li>QueryDSL 검색 필터</li>
-      </ul>
-      <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-      <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💬 짭카오톡</h3>
-      <p>카카오톡 스타일 채팅 서비스를 직접 만들어 보는 프로젝트</p>
-      <ul>
-        <li>채팅방 · 메시지 엔티티 설계</li>
-        <li>SSR 버전(Thymeleaf)도 따로 구현</li>
-      </ul>
-      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 RedisJWT</h3>
-      <p>Redis로 Refresh Token을 관리하는 JWT 인증 실습</p>
-      <ul>
-        <li>토큰 발급 · 재발급 · 로그아웃 흐름</li>
-        <li>Spring Security 필터 체인 구성</li>
-      </ul>
-      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎙️ <a href="https://github.com/hwannn123/voiceChat">voiceChat</a></h3>
-      <p>Spring WebSocket 실시간 채팅 토이 프로젝트</p>
-      <ul>
-        <li>WebSocket 설정과 메시지 브로드캐스트</li>
-        <li>Thymeleaf + JS 클라이언트</li>
-      </ul>
-      <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-      <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/kimhwanhui12/CodingTest">CodingTest</a></h3>
-      <p>취준 코딩테스트 스터디 저장소 (팀 운영)</p>
-      <ul>
-        <li>프로그래머스 · 백준 문제 풀이 기록</li>
-        <li>하루 1~2 PR 규칙으로 꾸준히</li>
-      </ul>
-      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Algorithm-FFA116?style=flat-square" />
     </td>
   </tr>
 </table>
 
 <details>
-<summary>📖 <b>Spring 학습 저장소</b></summary>
+<summary>🧪 <b>Toy Projects & Study</b></summary>
 <br>
+
+**Toy Projects**
+
+| 프로젝트 | 내용 |
+| --- | --- |
+| 🤖 AI 커뮤니티 서비스 | Spring AI(OpenAI) 연동 커뮤니티 · Spring Security 로그인 · 메일 인증 · QueryDSL 검색 |
+| 💬 짭카오톡 | 카카오톡 스타일 채팅 서비스 · 채팅방/메시지 엔티티 설계 · SSR(Thymeleaf) 버전 |
+| 🔐 RedisJWT | Redis로 Refresh Token 관리 · 발급/재발급/로그아웃 · Security 필터 체인 |
+| 🎙️ [voiceChat](https://github.com/hwannn123/voiceChat) | Spring WebSocket 실시간 채팅 · 메시지 브로드캐스트 |
+
+**Study**
 
 | 저장소 | 내용 |
 | --- | --- |
+| 🧠 [CodingTest](https://github.com/kimhwanhui12/CodingTest) | 취준 코딩테스트 스터디 (팀 운영, 하루 1~2 PR) |
 | [springmvc](https://github.com/hwannn123/springmvc) | Spring MVC 구조와 동작 원리 |
 | [exception](https://github.com/hwannn123/exception) | 예외 처리 · 에러 페이지 · API 예외 |
 | [jdbc](https://github.com/hwannn123/jdbc) | JDBC · 커넥션 풀 · 트랜잭션 |
